@@ -1,0 +1,34 @@
+[project]
+name = "mi-hd-explorer"
+version = "0.1.0"
+description = "Interactive demographic + voting explorer for any Michigan State House district"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+
+dependencies = [
+    "geopandas>=1.0",
+    "pandas>=2.0,<3.0",
+    "numpy>=1.24,<3.0",
+    "shapely>=2.0",
+    "matplotlib>=3.7",
+    "pytidycensus>=1.2.5",
+    "osmnx>=2.0",
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-mock"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "pipelines"]

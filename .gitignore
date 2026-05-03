@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Secrets
+.env
+
+# Build artifacts (regenerable from the pipeline)
+cache/
+output/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
